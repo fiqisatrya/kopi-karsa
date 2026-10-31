@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fdf9f3;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface-variant": "#4f4541", "primary-fixed": "#f7ddd5", "inverse-surface": "#31302d", "on-surface": "#1c1c18", "tertiary-fixed-dim": "#4edea3", "on-error-container": "#93000a", "secondary-fixed-dim": "#ffb688", "on-secondary-fixed-variant": "#733500", "surface-tint": "#6d5a54", "error-container": "#ffdad6", "surface-container-low": "#f7f3ed", "surface-container": "#f1ede7", "secondary": "#974800", "on-tertiary-fixed": "#002113", "background": "#fdf9f3", "outline-variant": "#d2c3bf", "on-secondary-container": "#6b3100", "inverse-on-surface": "#f4f0ea", "secondary-container": "#ff9244", "on-primary-fixed": "#261814", "on-tertiary": "#ffffff", "tertiary": "#000b05", "error": "#ba1a1a", "on-primary-fixed-variant": "#54433d", "primary": "#110604", "surface-container-highest": "#e6e2dc", "surface-dim": "#dddad4", "outline": "#817471", "inverse-primary": "#dac1b9", "tertiary-fixed": "#6ffbbe", "on-secondary-fixed": "#311300", "surface-bright": "#fdf9f3", "on-error": "#ffffff", "tertiary-container": "#002617", "primary-fixed-dim": "#dac1b9", "surface-container-lowest": "#ffffff", "surface-container-high": "#ebe8e2", "surface": "#fdf9f3", "on-primary-container": "#99837c", "primary-container": "#2b1d18", "on-tertiary-container": "#009b6b", "secondary-fixed": "#ffdbc7", "on-secondary": "#ffffff", "on-background": "#1c1c18", "on-tertiary-fixed-variant": "#005236", "on-primary": "#ffffff", "surface-variant": "#e6e2dc" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "margin-desktop": "3rem", "space-md": "1rem", "space-sm": "0.5rem", "margin-tablet": "2rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin": "1.25rem", "gutter": "1rem", "space-xl": "2.5rem" }, "fontFamily": { "title-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "display": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"] }, "fontSize": { "title-md": ["16px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "display": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><img alt="Kopi Karsa Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUD-6z2NvJk4oVWBNZA6VIZl6XTulAxl3AgHfMxtV7AcC4oks_KdKYlKWsuw05K-94DEpGZ4SwW6PkFO3sKGTZD56NeH4cyrqK72Mp3k8v9395Ntts5MbxNPK9PrcNc9XiLyeUEyxoUnN4Cw9K7jrEhmq9zIfgkW_OpTAcZYy0gpjq4P_OgbpcMhOZQuCcGKZx1TEXbotBawfc5XrEgaaB8m-8rnfSuNjv76u00pm-EqgAbTrwAUc"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[14px]">location_on</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Cabang Terpilih</span></div><button class="flex items-center gap-space-xs text-left group"><span class="font-label-md text-label-md text-on-surface font-semibold truncate group-hover:text-secondary transition-colors">Kopi Karsa - Senopati</span><span class="material-symbols-outlined text-on-surface-variant text-[16px]">expand_more</span></button></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notifikasi" class="relative w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2 right-2 flex h-4 w-4 items-center justify-center rounded-full bg-secondary text-on-secondary font-label-sm text-[9px] font-bold ring-2 ring-surface">2</span></button><a aria-label="Profil Saya" class="w-11 h-11 rounded-full flex items-center justify-center p-0.5 hover:ring-2 hover:ring-secondary/40 transition-all" data-path="saya" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjP0EvXQeZcvjdb2BZvxdHBP_vU-9T3RDfN4teHefAN0QKmZ0mzDzZawe3qPaPnzU9jIhD5St9u9SRTOp9NMQtzOCNX28D1zZIPYRslSTnxhl-bUig-rvAeD_7Dqzx5b-XMU_ExYrNtwrYCD1-rY9ymxoP1j3TRjaWMcFIU5aGL4hYDzJ_8UeCq1aZCqZ3SoCzcdPKYq2R1Xb2UELvOy9pnL6tFI69TSuGyi7IONrdQGa3RTdMyDg"/></a></div></div></header><main class="flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-8">
+<!-- Exclusive Merch Hero Banner -->
+<section class="relative mx-margin mt-space-md rounded-lg overflow-hidden bg-primary-container text-on-primary shadow-md">
+<div class="relative w-full h-56 bg-cover bg-center flex flex-col justify-end p-space-lg" data-alt="Minimalist artisanal coffee merchandise collection shot flatlay on textured raw linen background. Featuring matte black insulated tumblers, handcrafted stoneware ceramic cups, canvas tote bags, and folded premium cotton tees in warm earthy tones with warm morning cinematic lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPU9RWT5CVoEPJrUe2NZHUS69__xmwTXgPnKKmg2GpR0J1VXTJVlPT1yL9HtKkaYvHBpKzkTizABQMsGT4AX4hYSlsteJO3n9N9T7GCch76Tx0QfIi1sls5sHR813Xfi76lVgsEU8OxRBsmurZE3zoBYTj3q7a_MIoorTNsz8jD-tlyyuNboE92UCMc8CivXeVYSvtPzWt5uCcsxIlDOHBGLJ8PnXsydX-lqhOmchsWVmwCjG0lLA')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col gap-space-xs">
+<div class="inline-flex items-center gap-space-xs bg-secondary-container/90 text-on-secondary-container px-3 py-1 rounded-full self-start shadow-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">Koleksi Terbatas 2024</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-primary-fixed leading-tight">
+          Karsa Lifestyle &amp; Merch
+        </h1>
+<p class="font-body-sm text-body-sm text-outline-variant max-w-[280px]">
+          Bawa Pulang Semangat Kopi Karsa ke ruang harianmu dengan estetika artisanal.
+        </p>
+</div>
+</div>
+</section>
+<!-- Eco Tumbler Refill Perk Card -->
+<section class="mx-margin mt-space-md">
+<div class="bg-secondary-fixed text-on-secondary-fixed p-space-md rounded-DEFAULT flex items-center gap-space-md shadow-sm">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">eco</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-space-xs mb-0.5">
+<span class="font-label-sm text-label-sm uppercase font-bold text-secondary tracking-wider">Keuntungan Refill</span>
+<span class="bg-secondary/15 text-secondary text-[9px] font-bold px-1.5 py-0.5 rounded-full">Hemat 15%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-secondary-fixed-variant leading-snug">
+          Bawa tumbler Karsa saat refill di outlet, dapatkan diskon 15% setiap pembelian kopi selamanya!
+        </p>
+</div>
+</div>
+</section>
+<!-- Category Filter Pills (Horizontal Scroll) -->
+<section class="mt-space-lg w-full">
+<div class="flex items-center justify-between px-margin mb-space-sm">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Kategori Merch</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">5 Kategori</span>
+</div>
+<div class="flex gap-space-sm overflow-x-auto px-margin no-scrollbar py-1" id="categoryScroll">
+<button class="category-btn whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md transition-all shadow-sm bg-primary text-on-primary" onclick="filterMerch('all', this)">
+        Semua
+      </button>
+<button class="category-btn whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" onclick="filterMerch('tumbler', this)">
+        Tumbler &amp; Botol
+      </button>
+<button class="category-btn whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" onclick="filterMerch('apparel', this)">
+        Kaos &amp; Apparel
+      </button>
+<button class="category-btn whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" onclick="filterMerch('bag', this)">
+        Totebag &amp; Canvas
+      </button>
+<button class="category-btn whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" onclick="filterMerch('brew', this)">
+        Alat Seduh Rumahan
+      </button>
+</div>
+</section>
+<!-- Merch Product Grid -->
+<section class="mt-space-md px-margin flex flex-col gap-space-md">
+<!-- Item 1: Tumbler -->
+<article class="merch-card bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex flex-col gap-space-sm transition-transform active:scale-[0.99]" data-category="tumbler">
+<div class="relative w-full h-48 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Matte black 500ml double-wall thermal tumbler with warm natural oak wood lid, standing on raw concrete counter with delicate steam and espresso cup next to it, studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2HZEP7I6DublBuI_Tut1nekkJEo6CUzbMHGpcrL-sdwLEuVpy8QfNo9JfN4sm17DWo6A_9un8YDN8Ga0FjvtpiutfXhD36nrB9BlDEYPzxuO8fi--1u4auwr3IhgmfLBpBw1ydISNjb-5oM13bGSPMSSQQca8ne5YvfSwSmOrZ5e8d478mRU48Bw2XByA_EclzLL8Lp92_RhS4jMund6oodt-2R87_7OSBwI3tKm_w94TXRhbPz4"/>
+<span class="absolute top-2.5 left-2.5 bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2.5 py-1 rounded-full font-semibold">
+          500ml
+        </span>
+<div class="absolute bottom-2.5 right-2.5 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Tersisa 4 pcs</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Thermal Series</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tahan Panas 12 Jam</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">
+          Karsa Thermal Tumbler 500ml
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Matte Black exterior premium dengan penutup kayu oak kedap udara. Menjaga suhu minuman nikmat seharian.
+        </p>
+</div>
+<!-- Point Exchange Perk Badge -->
+<div class="bg-surface-container-low px-3 py-2 rounded-DEFAULT flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">loyalty</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atau tukar dengan</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-secondary">1.800 Pts</span>
+</div>
+<!-- Price & Actions -->
+<div class="flex items-center justify-between pt-1 mt-1">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga Member</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-surface">Rp 189.000</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Tambah ke keranjang" class="w-11 h-11 rounded-full bg-surface-container text-on-surface flex items-center justify-center hover:bg-surface-container-high transition-colors active:scale-95" onclick="addToCart('Karsa Thermal Tumbler 500ml', 'Rp 189.000')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+<button class="h-11 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center hover:bg-primary-container transition-colors shadow-sm active:scale-95" onclick="directCheckout('Karsa Thermal Tumbler 500ml', 'Rp 189.000')">
+            Beli Sekarang
+          </button>
+</div>
+</div>
+</article>
+<!-- Item 2: Heavyweight T-Shirt Charcoal -->
+<article class="merch-card bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex flex-col gap-space-sm transition-transform active:scale-[0.99]" data-category="apparel">
+<div class="relative w-full h-48 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Artisan heavyweight 24s cotton streetwear t-shirt in washed vintage charcoal color with back graphic typography reading Artisan Roastery Kopi Karsa, styled cleanly on wooden hanger against warm cream stucco wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdsxbxOXmZYC3zP95VA4NEsh60oSR9k4qoJepfjVxM6lhEeXVvQ7ZAwYAePYWU3ymgLDF2Jf7lryyYIavSTEV3J0brxm0Iqs6DRbghXsMqlY5Nj7KveFOL_pQItM3Nd3GRCGMKLcP_HsOz_uAC9W-MPIGOnJXuo_SGX2CYMTWozPtBj3f4o8YxdtNMl_jVx1iDXf61NsZi-v7bUOQ686goPFbW_46S3L_V2mi3ciD2HjK90VpsOmA"/>
+<div class="absolute top-2.5 left-2.5 flex gap-1">
+<span class="bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2 py-0.5 rounded-full font-semibold">S</span>
+<span class="bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2 py-0.5 rounded-full font-semibold">M</span>
+<span class="bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2 py-0.5 rounded-full font-semibold">L</span>
+<span class="bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2 py-0.5 rounded-full font-semibold">XL</span>
+</div>
+<div class="absolute bottom-2.5 right-2.5 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Tersisa 8 pcs</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Heavy Cotton 24s</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Washed Charcoal</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">
+          Kaos Karsa "Artisan Roastery"
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Sablon grafis retro coffee bean bertekstur lembut. Nyaman berpori sejuk untuk rutinitas nongkrong berjam-jam.
+        </p>
+</div>
+<div class="bg-surface-container-low px-3 py-2 rounded-DEFAULT flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">loyalty</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atau tukar dengan</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-secondary">1.600 Pts</span>
+</div>
+<div class="flex items-center justify-between pt-1 mt-1">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga Member</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-surface">Rp 165.000</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Tambah ke keranjang" class="w-11 h-11 rounded-full bg-surface-container text-on-surface flex items-center justify-center hover:bg-surface-container-high transition-colors active:scale-95" onclick="addToCart('Kaos Karsa Artisan Roastery', 'Rp 165.000')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+<button class="h-11 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center hover:bg-primary-container transition-colors shadow-sm active:scale-95" onclick="directCheckout('Kaos Karsa Artisan Roastery', 'Rp 165.000')">
+            Beli Sekarang
+          </button>
+</div>
+</div>
+</article>
+<!-- Item 3: Oversized Pocket Tee Cream -->
+<article class="merch-card bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex flex-col gap-space-sm transition-transform active:scale-[0.99]" data-category="apparel">
+<div class="relative w-full h-48 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Cream latte oversized boxy pocket tee shirt neatly folded with embroidered minimalist text Ngopi Dulu on the chest pocket, aesthetic soft daylight coffee house aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6UwbD6W9dsRb4nQF5Wk5tcA04GyzZP7jU9y5dFOMf9uClbbsx32Wu1HTvyBB5AhGOYEsrAi4ence6N_aHQGJwX7_nScpDw3BA1dAOmQwklJq4DYocppPbnGbqmqy1QmWWQZ5fYCTwFZCCaCC-qOSFj3zy4T0x2lXwCiZylbCCDk_cNkrdeS9sOqQTtzABOtqx460jQooiVI5N2CPppdKZcDKv0KjRqms42lsG5KRCAuA-JUzbxdU"/>
+<div class="absolute top-2.5 left-2.5 flex gap-1">
+<span class="bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2 py-0.5 rounded-full font-semibold">M</span>
+<span class="bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2 py-0.5 rounded-full font-semibold">L</span>
+<span class="bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2 py-0.5 rounded-full font-semibold">XL</span>
+</div>
+<div class="absolute bottom-2.5 right-2.5 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Tersisa 11 pcs</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Oversized Fit</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cream Latte</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">
+          Oversized Pocket Tee "Ngopi Dulu"
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Potongan santai boxy silhouette dengan detail saku bordir minimalis. Lembut menyerap keringat.
+        </p>
+</div>
+<div class="bg-surface-container-low px-3 py-2 rounded-DEFAULT flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">loyalty</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atau tukar dengan</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-secondary">1.500 Pts</span>
+</div>
+<div class="flex items-center justify-between pt-1 mt-1">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga Member</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-surface">Rp 155.000</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Tambah ke keranjang" class="w-11 h-11 rounded-full bg-surface-container text-on-surface flex items-center justify-center hover:bg-surface-container-high transition-colors active:scale-95" onclick="addToCart('Oversized Pocket Tee Ngopi Dulu', 'Rp 155.000')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+<button class="h-11 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center hover:bg-primary-container transition-colors shadow-sm active:scale-95" onclick="directCheckout('Oversized Pocket Tee Ngopi Dulu', 'Rp 155.000')">
+            Beli Sekarang
+          </button>
+</div>
+</div>
+</article>
+<!-- Item 4: Ceramic Cup Vintage Set -->
+<article class="merch-card bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex flex-col gap-space-sm transition-transform active:scale-[0.99]" data-category="brew">
+<div class="relative w-full h-48 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Handcrafted rustic stoneware ceramic coffee cup and matching saucer with speckled cream and raw unglazed terracotta rim, poured with rich flat white latte art, warm soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj4SFVQp7NayL_1nV6oJYsoRcFhGpOKcxX9b3n5jsFpX-Kim-acRJIbK9fTQKEfPtHb_GbaR0fQ_12OxzFOSU_eK4DjSZdjT-DVUyKS6sdXJ0yHiqOQyjpZZfqua0iyEoqC_amuuHTfH_m3d2ECYDdS6Ka3CY-yHYOK7lfnUbnhjDw_NSEKaPJOm5NEiVUHLrCrRn0lkkRjQ9TGY7Tkc5SoDeUNxzwoCLP54PHbZeEgDg1MPsVSxI"/>
+<span class="absolute top-2.5 left-2.5 bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2.5 py-1 rounded-full font-semibold">
+          Set 220ml
+        </span>
+<div class="absolute bottom-2.5 right-2.5 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Tersisa 3 set</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Handcrafted Stoneware</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cup &amp; Saucer</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">
+          Karsa Ceramic Cup &amp; Saucer Vintage Set
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Dibuat pengrajin keramik lokal dengan glasir bintik alami. Memberikan sensasi taktil hangat saat menikmati espresso &amp; latte.
+        </p>
+</div>
+<div class="bg-surface-container-low px-3 py-2 rounded-DEFAULT flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">loyalty</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atau tukar dengan</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-secondary">1.200 Pts</span>
+</div>
+<div class="flex items-center justify-between pt-1 mt-1">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga Member</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-surface">Rp 120.000</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Tambah ke keranjang" class="w-11 h-11 rounded-full bg-surface-container text-on-surface flex items-center justify-center hover:bg-surface-container-high transition-colors active:scale-95" onclick="addToCart('Karsa Ceramic Cup &amp; Saucer Vintage Set', 'Rp 120.000')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+<button class="h-11 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center hover:bg-primary-container transition-colors shadow-sm active:scale-95" onclick="directCheckout('Karsa Ceramic Cup &amp; Saucer Vintage Set', 'Rp 120.000')">
+            Beli Sekarang
+          </button>
+</div>
+</div>
+</article>
+<!-- Item 5: Canvas Tote Bag with Cup Holder -->
+<article class="merch-card bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex flex-col gap-space-sm transition-transform active:scale-[0.99]" data-category="bag">
+<div class="relative w-full h-48 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Heavy organic natural cotton canvas tote bag showing interior cup holder sleeve securing a reusable coffee tumbler upright, hanging naturally in modern coffee roastery interior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZwu37UOI1h7PGTBPHEsaWkZ_obY9lQGGgBd69mYI-bmHP2q846oLh4G9sSnt08Sd-OaLAXXXqscU-RCT1hU1p6XO_P2Al9PeVESJvQtiVAlVEWRmDoDwr9nMF3_zllJchKh5YaO0KCnaV4_cu36eKWyijajVEShi4dxnB3ho2UorH4xn6Fgaqxg4sBSv_QgfGrqju1R7nmf9q5lFNzP5cXKCJ1vFHb-9QCxEzStmZxh2jnkrdytI"/>
+<span class="absolute top-2.5 left-2.5 bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2.5 py-1 rounded-full font-semibold">
+          Heavy Canvas
+        </span>
+<div class="absolute bottom-2.5 right-2.5 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Tersisa 14 pcs</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Functional Carry</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Built-in Cup Slot</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">
+          Karsa Canvas Tote with Cup Holder
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Dilengkapi kompartemen interior khusus tumbler agar kopi tidak tumpah saat mobilitas tinggi harian.
+        </p>
+</div>
+<div class="bg-surface-container-low px-3 py-2 rounded-DEFAULT flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">loyalty</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atau tukar dengan</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-secondary">900 Pts</span>
+</div>
+<div class="flex items-center justify-between pt-1 mt-1">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga Member</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-surface">Rp 89.000</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Tambah ke keranjang" class="w-11 h-11 rounded-full bg-surface-container text-on-surface flex items-center justify-center hover:bg-surface-container-high transition-colors active:scale-95" onclick="addToCart('Karsa Canvas Tote Bag', 'Rp 89.000')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+<button class="h-11 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center hover:bg-primary-container transition-colors shadow-sm active:scale-95" onclick="directCheckout('Karsa Canvas Tote Bag', 'Rp 89.000')">
+            Beli Sekarang
+          </button>
+</div>
+</div>
+</article>
+<!-- Item 6: V60 Origami Ceramic Dripper Limited -->
+<article class="merch-card bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex flex-col gap-space-sm transition-transform active:scale-[0.99]" data-category="brew">
+<div class="relative w-full h-48 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Elegant origami fluted ceramic coffee dripper in signature deep roast amber glaze seated on acacia wood collar stand atop a glass server, manual pour over coffee ritual." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEp8ip-dzLrmddBWu1Y8qCgmaXSxqeF0o5XY3Im6bqMe2SDDxk0Bv_Jo53OCu8ejkTB093pPW5MFBkrEgieygXcJqi_fucLyWw-TCY2X4QqI1J8Olsen8vsd_9cplHp3NuA5mkj8OexUu1W5o9gCbRc_Cy7gv5CGsl7fhousuUHDc6cXm7oDVMAtFmHrjKZXxkus1LXdxPz9z_W5KH1aLK37hmjKn1qYGDMDCHiZtNt7kPlL3gn00"/>
+<span class="absolute top-2.5 left-2.5 bg-primary/80 backdrop-blur-sm text-primary-fixed text-label-sm font-label-sm px-2.5 py-1 rounded-full font-semibold">
+          1-2 Cups
+        </span>
+<div class="absolute bottom-2.5 right-2.5 bg-surface-container-lowest/90 backdrop-blur-sm px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Tersisa 2 pcs</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Brewing Master</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Limited Edition</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">
+          V60 Origami Dripper Karsa Edition
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Desain 20 lipatan geometris memaksimalkan ekstraksi aroma buah &amp; floral kopi single-origin Karsa.
+        </p>
+</div>
+<div class="bg-surface-container-low px-3 py-2 rounded-DEFAULT flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]" style="font-variation-settings: 'FILL' 1;">loyalty</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atau tukar dengan</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-secondary">2.100 Pts</span>
+</div>
+<div class="flex items-center justify-between pt-1 mt-1">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga Member</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-surface">Rp 210.000</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Tambah ke keranjang" class="w-11 h-11 rounded-full bg-surface-container text-on-surface flex items-center justify-center hover:bg-surface-container-high transition-colors active:scale-95" onclick="addToCart('V60 Origami Dripper Karsa Edition', 'Rp 210.000')">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+<button class="h-11 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center hover:bg-primary-container transition-colors shadow-sm active:scale-95" onclick="directCheckout('V60 Origami Dripper Karsa Edition', 'Rp 210.000')">
+            Beli Sekarang
+          </button>
+</div>
+</div>
+</article>
+</section>
+<!-- Interactive Floating Toast for Cart Delight -->
+<div class="fixed bottom-24 inset-x-margin z-50 transform translate-y-32 opacity-0 transition-all duration-300 pointer-events-none" id="toastNotification">
+<div class="bg-primary text-on-primary px-4 py-3 rounded-full shadow-xl flex items-center justify-between gap-3">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-label-md truncate" id="toastMessage">Item berhasil ditambahkan!</span>
+</div>
+<span class="material-symbols-outlined text-primary-fixed-dim text-[18px]">shopping_bag</span>
+</div>
+</div>
+<script>
+    function filterMerch(category, clickedElement) {
+      // Update chip styles
+      const buttons = document.querySelectorAll('.category-btn');
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-primary', 'text-on-primary');
+        btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+      clickedElement.classList.remove('bg-surface-container', 'text-on-surface-variant');
+      clickedElement.classList.add('bg-primary', 'text-on-primary');
+
+      // Filter product list
+      const cards = document.querySelectorAll('.merch-card');
+      cards.forEach(card => {
+        const itemCategory = card.getAttribute('data-category');
+        if (category === 'all' || itemCategory === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function showToast(text) {
+      const toast = document.getElementById('toastNotification');
+      const msg = document.getElementById('toastMessage');
+      if (!toast || !msg) return;
+      
+      msg.textContent = text;
+      toast.classList.remove('translate-y-32', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      
+      clearTimeout(window.__merchToastTimeout);
+      window.__merchToastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-32', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2600);
+    }
+
+    function addToCart(title, price) {
+      showToast(`+1 ${title} masuk keranjang`);
+    }
+
+    function directCheckout(title, price) {
+      showToast(`Menyiapkan pesanan: ${title}`);
+    }
+  </script>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-8px_30px_rgba(43,29,24,0.06)]" data-active-classes="text-secondary font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant transition-colors" data-path="beranda" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm tracking-tight">Beranda</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant transition-colors" data-path="menu" href="#"><span class="material-symbols-outlined text-[22px]">local_cafe</span><span class="font-label-sm text-label-sm tracking-tight">Menu</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 transition-colors text-secondary font-bold" data-path="merch" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="font-label-sm text-label-sm tracking-tight">Merch</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant transition-colors" data-path="pesanan" href="#"><span class="material-symbols-outlined text-[22px]">receipt_long</span><span class="font-label-sm text-label-sm tracking-tight">Pesanan</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant transition-colors" data-path="saya" href="#"><span class="material-symbols-outlined text-[22px]">workspace_premium</span><span class="font-label-sm text-label-sm tracking-tight">Saya</span></a></div></nav></body></html>

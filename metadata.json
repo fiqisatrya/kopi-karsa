@@ -1,0 +1,6 @@
+{
+  "name": "Kopi Karsa",
+  "description": "Secangkir Karsa, Sejuta Cerita. Aplikasi pemesanan kopi artisan nusantara, merchandise eksklusif, dan loyalty reward terintegrasi Kopi Karsa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
