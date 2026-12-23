@@ -236,33 +236,6 @@ export default function App() {
     <div className="min-h-screen bg-[#ece7df] text-on-surface flex justify-center selection:bg-secondary-container selection:text-white">
       {/* Mobile/Tablet Application Shell */}
       <div className="w-full max-w-md bg-[#fdf9f3] min-h-screen flex flex-col relative shadow-2xl overflow-x-hidden">
-        {/* Navigation Flow Screen Switcher for Prototype Quick Inspection */}
-        <div className="bg-[#110604] text-[#f7ddd5] text-[10px] px-3 py-1 flex items-center justify-between z-50 shrink-0 border-b border-white/10">
-          <div className="flex items-center gap-1.5 font-mono">
-            <span className="w-1.5 h-1.5 rounded-full bg-secondary-container" />
-            <span className="font-bold uppercase tracking-wider text-white">KOPI KARSA</span>
-            <span className="text-white/40">/</span>
-            <span className="text-secondary-fixed capitalize font-semibold">{currentScreen}</span>
-          </div>
-          <div className="flex items-center gap-1">
-            {(['login', 'beranda', 'menu', 'merch', 'pesanan', 'saya'] as ScreenType[]).map(
-              (scr) => (
-                <button
-                  key={scr}
-                  onClick={() => setCurrentScreen(scr)}
-                  className={`px-1.5 py-0.5 rounded text-[9px] font-semibold transition-all ${
-                    currentScreen === scr
-                      ? 'bg-secondary text-white font-bold'
-                      : 'text-white/60 hover:text-white hover:bg-white/10'
-                  }`}
-                >
-                  {scr === 'login' ? 'Masuk' : scr.charAt(0).toUpperCase() + scr.slice(1)}
-                </button>
-              )
-            )}
-          </div>
-        </div>
-
         {/* Global Persistent Header (Shown on all screens except login) */}
         {currentScreen !== 'login' && (
           <Header
